@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1733734266 source:c:\users\user\onedrive\desktop\gec\1ere gec habiba\s1\c\magazin\projet c librery\p1.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1733693028 source:c:\users\user\onedrive\desktop\gec\1ere gec habiba\s1\c\magazin\projet c librery\projet magazin.c
+	<stdio.h>
+	<string.h>
+
